@@ -117,3 +117,5 @@ p,li,h1,h2,h3,h4,figcaption{text-wrap:pretty}
   .z-qnav__d{overflow-wrap:normal}
   p,li{hyphens:manual;overflow-wrap:break-word}
 }
+
+.z-tl{display:inline-block;max-width:100%}
