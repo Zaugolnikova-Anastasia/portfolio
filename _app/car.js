@@ -225,7 +225,7 @@
   function mount(root) {
     if (root.dataset.zc) return; root.dataset.zc = '1';
     Carousel(root, BANNERS, {
-      title: 'Баннеры', meta: 'OIRO, Циан, Plateform, Kaspersky, «Тануки», #FARШ, медвебинары, Villeroy & Boch, TNF EXPO', cls: 'zc--wide',
+      title: 'Баннеры', meta: 'OIRO, Циан, Plateform, Kaspersky, «Тануки», #FARШ, медвебинары, Villeroy & Boch, TNF EXPO', cls: 'zc--wide',
       height: function (w) { return w < 640 ? Math.round(w * 0.42) : Math.min(360, Math.round(w * 0.26)); },
       gap: 18, side: 0.78, show: 3, interval: 2400
     });
@@ -238,7 +238,7 @@
   }
   function mountEmail(root) {
     Carousel(root, EMAILS, {
-      title: 'E-mail рассылки', meta: 'Письма для TNF EXPO и «Амбулаторного врача» — вёрстка под HTML', cls: 'zc--tall zc--email',
+      title: 'E‑mail рассылки', meta: 'Письма для TNF EXPO и «Амбулаторного врача» — вёрстка под HTML', cls: 'zc--tall zc--email',
       aspect: 0.72,
       height: function (w) { return w < 640 ? Math.round(w * 0.95) : Math.min(500, Math.round(w * 0.38)); },
       gap: 18, side: 0.8, show: 3, interval: 5000
